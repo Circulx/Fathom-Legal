@@ -21,6 +21,7 @@ const STATIC_ROUTES: { path: string; priority: number; changeFrequency: Entry['c
   { path: '/services/intellectualproperty', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/services/realestatesolutions', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/services/reitsolutions', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/services/dpdp', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/web3law', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/valueboostingsolutions', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/valueboostingsolutions/chieflegalofficerservice', priority: 0.7, changeFrequency: 'monthly' },

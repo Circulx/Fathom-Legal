@@ -90,13 +90,7 @@ export const Navbar = ({ page }) => {
                   REIT Solution
                   <div className="absolute bottom-0 left-5 right-5 h-px bg-gray-200"></div>
                 </Link>
-                <Link
-                  href="/services/dpdp"
-                  className="block px-5 py-3 text-gray-900 hover:bg-[#FAFAFA] hover:text-[#A5292A] relative"
-                >
-                  DPDP
-                  <div className="absolute bottom-0 left-5 right-5 h-px bg-gray-200"></div>
-                </Link>
+                
                 <Link
                   href="/services/dpdp-compliance"
                   className="block px-5 py-3 text-gray-900 hover:bg-[#FAFAFA] hover:text-[#A5292A]"
